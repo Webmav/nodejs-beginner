@@ -1,11 +1,11 @@
 const { GoogleGenAI } = require("@google/genai");
 
-const client = new GoogleGenAI();
+const ai = new GoogleGenAI();
 
 async function run() {
-    const response = await client.models.generateContent({
+    const response = await ai.models.generateContent({
         model: "gemini-2.5-flash",
-        input: "Say hello in three different languages.",
+        contents: "Say hello in three different languages.",
     });
 
     console.log(response.text)
